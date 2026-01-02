@@ -1,0 +1,93 @@
+@import url("https://fonts.googleapis.com/css2?family=Antonio:wght@100..700&display=swap");
+@import "tailwindcss";
+
+
+@font-face {
+  font-family: "ProximaNova, sans-serif";
+  src: url('/fonts/ProximaNova-Regular.otf');
+}
+
+html,
+body{
+  margin:0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  background-color: #faeade;
+  color:#523122;
+  font-family: "Antonio",sans-serif;
+  overflow-x:hidden;
+  scrollbar-width: none
+}
+
+body::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}
+
+@theme {
+   --color-black: #222123;
+  --color-main-bg: #232224;
+  --color-white: #ffffff;
+  --color-dark-brown: #523122;
+  --color-mid-brown: #a26833;
+  --color-light-brown: #e3a458;
+  --color-red-brown: #7f3b2d;
+  --color-yellow-brown: #a26833;
+  --color-milk-yellow: #e3d3bc;
+  --color-red: #a02128;
+  --color-milk: #faeade;
+  --font-sans: "Antonio", sans-serif;
+  --font-paragraph: "ProximaNova, sans-serif";
+}
+
+@layer utilities {
+  .flex-center{
+  @apply flex justify-center items-center ;
+}
+  .col-center{
+    @apply flex flex-col justify-center items-center ; 
+  }
+  .abs-center{
+    @apply absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 ;
+  }
+}
+
+@layer components {
+  .hero-container{
+  @apply bg-milk w-screen h-dvh overflow-hidden relative;
+}
+.hero-content{
+  @apply z-10 relative w-full h-full pt-50 md:pt-50 items-center translate-y-10 flex flex-col 2xl:pt-0 2xl:justify-center;
+}
+.hero-title{
+  @apply text-dark-brown font-sans 2xl:text-[8.5rem] md:text-[6rem] sm:text-8xl text-5xl font-bold uppercase leading-[9vw] mb-5;
+}
+.hero-text-scroll{
+  
+}
+.slider-wrapper{
+  @apply lg:h-dvh min-h-dvh md:min-h-fit w-full mt-0 md:mt-80 lg:mt-0;
+}
+ .general-title {
+    @apply 2xl:text-[8.5rem] md:text-8xl text-5xl font-bold uppercase leading-[9vw] tracking-[-.35vw];
+  }
+   h1 {
+          @apply uppercase 2xl:text-[8rem] md:text-[6rem] text-5xl font-bold text-[#fce1cd] leading-[9vw] tracking-[-.35vw] 2xl:px-[1.2vw] px-3 2xl:pb-[1vw] pb-5 2xl:py-0 py-3;
+        }
+  .benefits-section{
+    @apply h-fit bg-main-bg overflow-hidden relative;
+  }
+  .testimonial-section{
+    @apply bg-milk relative w-full h-[120dvh] 
+  }
+  .footer-section{
+     @apply 2xl:min-h-dvh overflow-hidden relative bg-[#222123];;
+  }
+}
+.nutrition-section{
+  background-color: #faeade00;
+  background-image: radial-gradient(circle, #f3ece2, #dcccb0);
+}
+
+
+
