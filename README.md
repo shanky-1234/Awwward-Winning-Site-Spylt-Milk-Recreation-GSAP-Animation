@@ -1,16 +1,9 @@
-# React + Vite
+Some Screenshots
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<img width="1915" height="871" alt="image" src="https://github.com/user-attachments/assets/623429d9-c7e4-4519-af2f-1680764a7d75" />
 
-Currently, two official plugins are available:
+<img width="1919" height="832" alt="image" src="https://github.com/user-attachments/assets/4a9b9602-9845-4852-83a6-32db814c83a5" />
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+<img width="1919" height="971" alt="image" src="https://github.com/user-attachments/assets/b8326114-e4ea-4118-9806-f4a0170b8508" />
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+<img width="594" height="635" alt="image" src="https://github.com/user-attachments/assets/ea3cde4b-2de5-419b-8dbd-8cd8197f82ff" />
